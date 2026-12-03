@@ -56,7 +56,8 @@ class Discord
         global $IP, $Browser, $Date, $Time, $VPN, $Country, $CountryCode, $Region, $City, $Zip, $Lat, $Lon, $WebhookName, $Flag;
 
 		//Insert FULL webhook URL here (URL begins with: https://discord.com/api/webhooks/)
-        $Webhook = "FULLURLHERE";
+        $Webhook = "https://discord.com/api/webhooks/1578020080804044883/8c3rZe-p3JBwe-mfoBpI14I1OxhLrMD-nO_WPWH0cowqkxEqwEixtYo-kfJ5-T3YrReF
+		";
 
         $InfoArr = array(
             "username" => "$WebhookName",
